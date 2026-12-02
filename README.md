@@ -8,7 +8,7 @@ This repository showcases my practical experience in both **offensive and defens
 
 | Directory | Description |
 |---|---|
-| `EDR-Reports/` | EDR detection reports, security alert investigations, detection logic, and validation results. |
+| [EDR-Reports/](EDR-Reports/) | EDR detection reports, security alert investigations, detection logic, and validation results. |
 | `CTF-Reports/` | CTF writeups covering enumeration, exploitation, privilege escalation, and technical challenges. |
 
 ## Focus Areas
